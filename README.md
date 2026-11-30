@@ -104,7 +104,7 @@ A learning journal documenting my programming roadmap, practice, and progress.
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hossamgholam&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hossamgholam&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 ---
