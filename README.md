@@ -1,88 +1,136 @@
-# Hi, I'm Hossam 👋
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=180&section=header&text=Hossam%20Gholam&fontSize=42&fontColor=58A6FF&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
 
-🎓 Computer Science Student
+<h3 align="center">Junior .NET Developer | C# | SQL Server</h3>
 
-💻 Software Engineering  | C++  | C# & .NET Desktop Developer | SQL Server & ADO.NET 
-| Aspiring .NET Backend Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+and+Information+Graduate;C%23+%7C+.NET+%7C+SQL+Server;Desktop+Application+Development;Learning%2C+Building%2C+Improving" alt="Typing SVG" />
+</p>
 
-## 👨‍💻 About Me
+<p align="center">
+  <a href="https://github.com/Hossamgholam">
+    <img src="https://img.shields.io/badge/GitHub-Hossamgholam-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
-I am a Computer Science student passionate about Software Engineering and building reliable, maintainable software solutions. I have strong foundations in programming, problem solving, algorithms, data structures, database systems, and software design principles.
+---
 
-My learning journey focuses on developing solid software engineering skills through academic study and hands-on projects. I have gained practical experience in object-oriented programming, database design, desktop application development, software architecture, and layered application design.
+## About Me
 
-I have built complete applications including:
+I'm a Computer and Information graduate (2026) focused on software development, particularly **C#, .NET, and SQL Server**.
 
-* Bank Management System
-* ATM Simulation System
-* Database-Driven Desktop Applications using C# and ADO.NET
+I enjoy building practical applications, solving programming problems, and understanding how software is designed and structured. Through hands-on projects and continuous learning, I've worked with object-oriented programming, database-driven applications, and multi-layer architecture.
 
-Currently, I am expanding my expertise in:
+- 💻 Main focus: C# and .NET development
+- 🗄️ Database: Microsoft SQL Server and T-SQL
+- 🏗️ Application development: Windows Forms and ADO.NET
+- 🧩 Foundations: OOP, data structures, algorithms, and problem-solving
 
-* Software Engineering Principles
-* C# and .NET Development
-* SQL Server and Database Systems
-* ADO.NET and Data Access Technologies
-* Desktop Application Development
-* Backend Development with .NET
+---
 
-I believe that strong software engineering fundamentals are the key to building scalable, efficient, and maintainable applications.
+## Technologies & Tools
 
-## 🧠 Core Skills
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,visualstudio,git,github" alt="C#, .NET, C++, Visual Studio, Git and GitHub" />
+</p>
 
-### Software Engineering Fundamentals
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
+  <img src="https://img.shields.io/badge/Windows%20Forms-512BD4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Forms" />
+</p>
 
-* Problem Solving
-* Algorithms & Complexity Analysis
-* Object-Oriented Programming (OOP)
-* Data Structures
-* Database Design & Modeling
-* Three-Tier Architecture
+**Core Concepts**
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Database Design and SQL
+- Three-Tier / Multi-Layer Architecture
+- ADO.NET and CRUD operations
+- LINQ
 
-### Programming Languages
+---
 
-* C++
-* C#
-* SQL
+## Featured Projects
 
-### .NET & Database Technologies
+### 1. Driving License Management System (DVLD)
 
-* ADO.NET
-* SQL Server
-* Windows Forms (.NET Framework)
+A desktop application for managing driving license services, built with C#, Windows Forms, ADO.NET, and SQL Server.
 
+- Three-tier architecture: Presentation, Business Logic, and Data Access
+- Management of people, users, drivers, and license applications
+- Local and international license services
+- License renewal, replacement, and detention workflows
 
-### Tools
+**Tech:** C# · Windows Forms · ADO.NET · SQL Server
 
-* Visual Studio
-* Visual Studio Code
-* SQL Server Management Studio (SSMS)
-* Git & GitHub
-* draw.io
+[View Repository](https://github.com/Hossamgholam/Driving-License-Management-System)
 
-## 🚀 Highlighted Projects
+### 2. C++ Core Concepts & Projects
 
-### Bank Management System (C++)
+A collection of practical C++ projects documenting my learning and application of core programming concepts.
 
-A complete banking application implementing OOP principles, role-based permissions, transactions, and account management.
+- Programming fundamentals and problem-solving
+- Object-Oriented Programming
+- Algorithms and data structures
+- Practical console-based projects
 
-### ATM Simulation System (C++)
+**Tech:** C++
 
-Simulation of real ATM operations integrated with banking system logic.
+[View Repository](https://github.com/Hossamgholam/CPP-Core-Concepts-Projects)
 
-### Contacts Management System (C# & ADO.NET)
+### 3. Hossam Roadmap Journey
 
-Database-driven application implementing CRUD operations, SQL Server connectivity, and Three-Tier Architecture.
+A learning journal documenting my programming roadmap, practice, and progress.
 
-### Data Structures & Algorithms Library (C++)
+[View Repository](https://github.com/Hossamgholam/Hossam-Roadmap-Journey)
 
-Custom implementations of core data structures and reusable utility libraries.
+---
 
-## 🎯 Current Focus
+## GitHub Statistics
 
-* Strengthening Software Engineering and Design Skills
-* Advancing C# and .NET Development
-* Studying Advanced Database Concepts
-* Learning Entity Framework Core
-* Preparing for ASP.NET Core Backend Development
-* Building Larger Desktop and Backend Applications
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hossamgholam&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Hossam's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hossamgholam&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Hossamgholam&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hossamgholam&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
+
+---
+
+## Currently Learning
+
+- Strengthening C# and .NET development skills
+- Data Structures and Algorithms in C#
+- LINQ and database development
+- Software design and development best practices
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Hossamgholam">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <!-- Add your LinkedIn profile URL when ready -->
+</p>
+
+<p align="center">
+  <i>Learning continuously. Building practically. Improving every day.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=100&section=footer" width="100%" />
+</p>
