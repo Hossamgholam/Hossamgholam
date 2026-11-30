@@ -1,80 +1,88 @@
-# Hi, I'm Hossam Gholam 👋
+# Hi, I'm Hossam 👋
 
-### Junior .NET Developer | C# | SQL Server
+🎓 Computer Science Student
 
-I’m a Computer and Information graduate passionate about software development and building practical applications.
+💻 Software Engineering  | C++  | C# & .NET Desktop Developer | SQL Server & ADO.NET 
+| Aspiring .NET Backend Developer
 
-My main focus is **C#, .NET, and SQL Server**, with an interest in software architecture, problem-solving, and writing clean, maintainable code.
+## 👨‍💻 About Me
 
----
+I am a Computer Science student passionate about Software Engineering and building reliable, maintainable software solutions. I have strong foundations in programming, problem solving, algorithms, data structures, database systems, and software design principles.
 
-### 🛠️ Technologies & Tools
+My learning journey focuses on developing solid software engineering skills through academic study and hands-on projects. I have gained practical experience in object-oriented programming, database design, desktop application development, software architecture, and layered application design.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,sqlserver,git,github" />
-</p>
+I have built complete applications including:
 
-**Core Concepts**
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Multi-Layer Architecture
-- Database Design & SQL
-- ADO.NET
+* Bank Management System
+* ATM Simulation System
+* Database-Driven Desktop Applications using C# and ADO.NET
 
----
+Currently, I am expanding my expertise in:
 
-### 🚀 Featured Projects
+* Software Engineering Principles
+* C# and .NET Development
+* SQL Server and Database Systems
+* ADO.NET and Data Access Technologies
+* Desktop Application Development
+* Backend Development with .NET
 
-#### 1. Driving & Vehicle License Department (DVLD)
+I believe that strong software engineering fundamentals are the key to building scalable, efficient, and maintainable applications.
 
-A Windows Forms desktop application built using C# and SQL Server.
+## 🧠 Core Skills
 
-- Multi-layer architecture:
-  - Presentation Layer
-  - Business Logic Layer
-  - Data Access Layer
-- Database operations using ADO.NET.
-- Management of people, drivers, users, and license applications.
-- Object-Oriented Programming and reusable components.
+### Software Engineering Fundamentals
 
-#### 2. C++ Core Concepts & Projects
+* Problem Solving
+* Algorithms & Complexity Analysis
+* Object-Oriented Programming (OOP)
+* Data Structures
+* Database Design & Modeling
+* Three-Tier Architecture
 
-A learning repository documenting my C++ programming journey through practical projects.
+### Programming Languages
 
-- Programming fundamentals.
-- Problem-solving and algorithms.
-- Object-Oriented Programming.
-- Data structures and practical exercises.
+* C++
+* C#
+* SQL
 
-🔗 [View C++ Projects](https://github.com/Hossamgholam/CPP-Core-Concepts-Projects)
+### .NET & Database Technologies
 
----
+* ADO.NET
+* SQL Server
+* Windows Forms (.NET Framework)
 
-### 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hossamgholam&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hossamgholam&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
+### Tools
 
----
+* Visual Studio
+* Visual Studio Code
+* SQL Server Management Studio (SSMS)
+* Git & GitHub
+* draw.io
 
-### 🌱 Currently Learning
+## 🚀 Highlighted Projects
 
-- Advanced C# and .NET.
-- Data Structures and Algorithms.
-- LINQ and database development.
-- Software engineering best practices.
+### Bank Management System (C++)
 
----
+A complete banking application implementing OOP principles, role-based permissions, transactions, and account management.
 
-### 📫 Connect With Me
+### ATM Simulation System (C++)
 
-- LinkedIn: [Add your LinkedIn URL](YOUR_LINKEDIN_URL)
-- Email: YOUR_PROFESSIONAL_EMAIL
+Simulation of real ATM operations integrated with banking system logic.
 
----
+### Contacts Management System (C# & ADO.NET)
 
-<p align="center">
-  <i>Learning continuously. Building practically. Improving every day.</i>
-</p>
+Database-driven application implementing CRUD operations, SQL Server connectivity, and Three-Tier Architecture.
+
+### Data Structures & Algorithms Library (C++)
+
+Custom implementations of core data structures and reusable utility libraries.
+
+## 🎯 Current Focus
+
+* Strengthening Software Engineering and Design Skills
+* Advancing C# and .NET Development
+* Studying Advanced Database Concepts
+* Learning Entity Framework Core
+* Preparing for ASP.NET Core Backend Development
+* Building Larger Desktop and Backend Applications
